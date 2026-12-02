@@ -1,0 +1,3 @@
+# Wise Registry
+
+Windows reference.
